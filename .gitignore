@@ -6,3 +6,5 @@ __pycache__/
 venv/
 memory/*.json
 !memory/.gitkeep
+.env.*
+!.env.example
