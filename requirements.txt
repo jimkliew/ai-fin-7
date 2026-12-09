@@ -1,3 +1,10 @@
 anthropic>=0.40.0
 python-dotenv>=1.0.0
 jupyter>=1.0.0
+
+# Security floors for transitive dependencies (OSV advisories)
+certifi>=2026.10.18
+httpcore2>=2.10.0
+httpx2>=2.12.0
+nbconvert>=7.17.2
+opentelemetry-api>=1.45.2
